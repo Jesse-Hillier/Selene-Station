@@ -58,8 +58,8 @@
   --muted: #ffda46;    /* secondary text       */
   --cyan: #ff6300;     /* h2, links            */
   --yellow: #ffba66;   /* h3, buttons, current */
-  --ff5f00: #ff6188;     /* accents              */
-  --green: #fff76;    /* pre text, ONLINE     */
+  --pink: #ff6188;     /* accents              */
+  --green: #ffff76;    /* pre text, ONLINE     */
   --radius: 14px;
   --wrap: 1120px;
 }
